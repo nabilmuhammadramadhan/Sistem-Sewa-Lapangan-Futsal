@@ -1,7 +1,7 @@
 <!-- Deskripsi -->
 Skenario berikut merupakan bahan latihan yang ditetapkan untuk jobsheet, bukan hasil pengumpulan kebutuhan lapangan futsal nyata. Skenario ini melanjutkan potongan model sebelumnya. Selain penyewa individu, tim/klub juga menyewa lapangan futsal untuk kegiatan latihan dan pertandingan. Penyewa individu dan tim/klub sama-sama dapat melihat ketersediaan jadwal dan mengajukan sewa lapangan. Petugas mengelola data lapangan: menambah lapangan baru, mengubah data lapangan, dan menghapus data lapangan yang tidak lagi dipakai. Setelah pengajuan sewa disetujui dan jadwal digunakan, petugas mencatat check-in/pengembalian lapangan. Pada saat mencatat check-in/pengembalian, petugas memeriksa dan mencatat kondisi lapangan. Dua use case utama pada potongan model ini, Ajukan Sewa Lapangan dan Catat Check-in/Pengembalian Lapangan, ditunjukkan realisasinya oleh collaboration yang bersesuaian.
 
-<!-- Tabel 4.3 Kebutuhan studi kasus Pertemuan 4 -->
+<!-- Tabel 4.3 Kebutuhan studi kasus -->
 |           ID         | Kebutuhan |
 | ---  ---  ---  ---  -| ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  --- |
 | FTS-R01 s.d. FTS-R06 | Kebutuhan sebelumnya tetap berlaku dan tidak berubah arti. |
